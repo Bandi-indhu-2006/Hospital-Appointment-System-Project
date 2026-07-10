@@ -1,0 +1,81 @@
+body{
+
+    margin:0;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:#f4f7fc;
+
+}
+
+.appointment-container{
+
+    width:500px;
+
+    margin:50px auto;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:12px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+
+}
+
+.appointment-container h1{
+
+    text-align:center;
+
+    color:#1976d2;
+
+    margin-bottom:25px;
+
+}
+
+.appointment-container select,
+
+.appointment-container input{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-bottom:18px;
+
+    border:1px solid #ccc;
+
+    border-radius:6px;
+
+    box-sizing:border-box;
+
+    font-size:15px;
+
+}
+
+.appointment-container button{
+
+    width:100%;
+
+    padding:12px;
+
+    background:#1976d2;
+
+    color:white;
+
+    border:none;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+.appointment-container button:hover{
+
+    background:#125aa0;
+
+}

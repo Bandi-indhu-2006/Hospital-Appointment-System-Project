@@ -1,0 +1,73 @@
+body{
+
+    margin:0;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:#f4f7fc;
+
+}
+
+.doctors-container{
+
+    width:1100px;
+
+    margin:40px auto;
+
+}
+
+.doctors-container h1{
+
+    text-align:center;
+
+    color:#1976d2;
+
+    margin-bottom:35px;
+
+}
+
+.doctor-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+}
+
+.doctor-card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:12px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+    transition:.3s;
+
+}
+
+.doctor-card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.doctor-card h2{
+
+    color:#1976d2;
+
+    margin-bottom:15px;
+
+}
+
+.doctor-card p{
+
+    margin:10px 0;
+
+    color:#444;
+
+}

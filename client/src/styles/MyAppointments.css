@@ -1,0 +1,95 @@
+body{
+
+    margin:0;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:#f4f7fc;
+
+}
+
+.myappointments-container{
+
+    width:1100px;
+
+    margin:40px auto;
+
+}
+
+.myappointments-container h1{
+
+    text-align:center;
+
+    color:#1976d2;
+
+    margin-bottom:30px;
+
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:white;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+}
+
+th{
+
+    background:#1976d2;
+
+    color:white;
+
+    padding:15px;
+
+    font-size:16px;
+
+}
+
+td{
+
+    padding:14px;
+
+    text-align:center;
+
+    border-bottom:1px solid #ddd;
+
+}
+
+tr:hover{
+
+    background:#f8f9fa;
+
+}
+
+.cancel-btn{
+
+    background:#e53935;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 16px;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.cancel-btn:hover{
+
+    background:#c62828;
+
+}
